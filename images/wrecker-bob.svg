@@ -1,0 +1,106 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+<title>Wrecker Bob</title>
+
+<defs>
+  <radialGradient id="burst" cx="50%" cy="45%" r="55%">
+    <stop offset="0%" stop-color="#dbe7f7"/>
+    <stop offset="100%" stop-color="#ffffff"/>
+  </radialGradient>
+</defs>
+
+<!-- background card -->
+<rect x="0" y="0" width="800" height="600" rx="24" fill="#ffffff"/>
+
+<!-- radiating sunburst behind Bob -->
+<g stroke="#c7d9f2" stroke-width="10" stroke-linecap="round">
+  <line x1="245" y1="290" x2="245" y2="60"/>
+  <line x1="245" y1="290" x2="120" y2="90"/>
+  <line x1="245" y1="290" x2="370" y2="90"/>
+  <line x1="245" y1="290" x2="60" y2="200"/>
+  <line x1="245" y1="290" x2="430" y2="200"/>
+</g>
+<circle cx="245" cy="290" r="150" fill="url(#burst)"/>
+
+<!-- ground shadow -->
+<ellipse cx="430" cy="472" rx="345" ry="18" fill="#0c1220" opacity="0.14"/>
+
+<!-- cargo box -->
+<rect x="350" y="140" width="380" height="260" rx="10" fill="#1e4b91" stroke="#0c1220" stroke-width="6"/>
+<rect x="350" y="330" width="380" height="34" fill="#f5f7fa" stroke="#0c1220" stroke-width="6"/>
+<text x="540" y="245" text-anchor="middle" font-family="Oswald, Arial, sans-serif" font-weight="700" font-size="52" fill="#f5f7fa" letter-spacing="2">WRECKER</text>
+<text x="540" y="300" text-anchor="middle" font-family="Oswald, Arial, sans-serif" font-weight="700" font-size="52" fill="#a9c4e8" letter-spacing="2">JUNK</text>
+<text x="540" y="354" text-anchor="middle" font-family="Oswald, Arial, sans-serif" font-weight="600" font-size="20" fill="#123262" letter-spacing="1">WESTPORT, CT &#8226; (203) 682-5754</text>
+
+<!-- cab body -->
+<rect x="140" y="230" width="215" height="170" rx="16" fill="#123262" stroke="#0c1220" stroke-width="6"/>
+
+<!-- window opening (Bob sits here) -->
+<rect x="168" y="252" width="150" height="92" rx="10" fill="none" stroke="#0c1220" stroke-width="6"/>
+
+<!-- door handle + line -->
+<line x1="168" y1="344" x2="318" y2="344" stroke="#0c1220" stroke-width="5"/>
+<circle cx="300" cy="368" r="5" fill="#a9c4e8"/>
+
+<!-- undercarriage -->
+<rect x="140" y="392" width="590" height="18" fill="#0c1220"/>
+
+<!-- wheels -->
+<circle cx="235" cy="422" r="46" fill="#0c1220"/>
+<circle cx="235" cy="422" r="19" fill="#a9c4e8"/>
+<circle cx="560" cy="422" r="46" fill="#0c1220"/>
+<circle cx="560" cy="422" r="19" fill="#a9c4e8"/>
+
+<!-- Bob: torso / shirt filling the lower window -->
+<path d="M178 344 L178 300 Q178 262 245 262 Q312 262 312 300 L312 344 Z" fill="#1e4b91" stroke="#0c1220" stroke-width="6"/>
+
+<!-- collar -->
+<path d="M222 268 L245 292 L268 268" fill="#f5f7fa" stroke="#0c1220" stroke-width="5" stroke-linejoin="round"/>
+
+<!-- name patch -->
+<ellipse cx="245" cy="320" rx="26" ry="13" fill="#f5f7fa" stroke="#0c1220" stroke-width="4"/>
+<text x="245" y="325" text-anchor="middle" font-family="Oswald, Arial, sans-serif" font-weight="700" font-size="14" fill="#123262" letter-spacing="1">BOB</text>
+
+<!-- resting arm on door, forearm out past the cab -->
+<path d="M178 320 Q120 330 95 352 Q88 358 96 366 Q104 373 112 366 Q140 348 186 340 Z" fill="#1e4b91" stroke="#0c1220" stroke-width="6" stroke-linejoin="round"/>
+<!-- rolled cuff -->
+<rect x="94" y="350" width="26" height="22" rx="6" fill="#f5f7fa" stroke="#0c1220" stroke-width="5" transform="rotate(-18 107 361)"/>
+<!-- fist + thumbs up -->
+<circle cx="78" cy="357" r="16" fill="#e3ac7a" stroke="#0c1220" stroke-width="5"/>
+<rect x="70" y="330" width="13" height="26" rx="6" fill="#e3ac7a" stroke="#0c1220" stroke-width="5"/>
+
+<!-- neck -->
+<rect x="233" y="248" width="24" height="24" fill="#e3ac7a" stroke="#0c1220" stroke-width="5"/>
+
+<!-- head -->
+<circle cx="245" cy="212" r="46" fill="#e3ac7a" stroke="#0c1220" stroke-width="6"/>
+
+<!-- ears -->
+<circle cx="196" cy="216" r="10" fill="#e3ac7a" stroke="#0c1220" stroke-width="5"/>
+<circle cx="294" cy="216" r="10" fill="#e3ac7a" stroke="#0c1220" stroke-width="5"/>
+
+<!-- cap -->
+<path d="M197 190 Q245 138 293 190 L293 196 Q245 172 197 196 Z" fill="#1e4b91" stroke="#0c1220" stroke-width="6" stroke-linejoin="round"/>
+<ellipse cx="245" cy="194" rx="54" ry="12" fill="#123262" stroke="#0c1220" stroke-width="6"/>
+<circle cx="245" cy="146" r="5" fill="#a9c4e8"/>
+
+<!-- eyebrows -->
+<rect x="212" y="204" width="24" height="7" rx="3" fill="#0c1220" transform="rotate(-6 224 207)"/>
+<rect x="256" y="204" width="24" height="7" rx="3" fill="#0c1220" transform="rotate(6 268 207)"/>
+
+<!-- eyes -->
+<circle cx="224" cy="216" r="4" fill="#0c1220"/>
+<circle cx="268" cy="216" r="4" fill="#0c1220"/>
+
+<!-- nose -->
+<path d="M245 214 Q252 226 245 230" fill="none" stroke="#0c1220" stroke-width="4" stroke-linecap="round"/>
+
+<!-- mustache -->
+<path d="M206 236 Q226 224 245 234 Q264 224 284 236 Q270 250 245 240 Q220 250 206 236 Z" fill="#3a4a63" stroke="#0c1220" stroke-width="5" stroke-linejoin="round"/>
+
+<!-- smile -->
+<path d="M226 246 Q245 258 264 246" fill="none" stroke="#0c1220" stroke-width="4" stroke-linecap="round"/>
+
+<!-- rosy cheeks -->
+<circle cx="206" cy="228" r="8" fill="#e3ac7a" opacity="0.001"/>
+
+</svg>
