@@ -31,6 +31,12 @@ document.addEventListener('DOMContentLoaded', function () {
         body: new FormData(form),
         headers: { 'Accept': 'application/json' }
       })
+        .then(function (res) {
+          return res.text().then(function (body) {
+            // Only show "sent" if the form service actually accepted it
+            if (!res.ok || /"success"\s*:\s*"?false|needs activation/i.test(body)) throw new Error('Form not accepted');
+          });
+        })
         .then(function () {
           if (successBox) successBox.classList.add('visible');
           form.reset();
@@ -192,7 +198,9 @@ document.addEventListener('DOMContentLoaded', function () {
       setActive((index + cards.length) % cards.length);
       isProgrammatic = true;
       clearTimeout(programmaticTimer);
-      cards[current].scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'nearest', inline: 'start' });
+      // Scroll only the review strip, never the page itself
+      var left = track.scrollLeft + cards[current].getBoundingClientRect().left - track.getBoundingClientRect().left;
+      track.scrollTo({ left: left, behavior: reduceMotion ? 'auto' : 'smooth' });
       // Smooth scroll fires async 'scroll' events for a bit after this call —
       // ignore them so the drag-sync listener below doesn't fight this jump.
       programmaticTimer = setTimeout(function () { isProgrammatic = false; }, 600);
