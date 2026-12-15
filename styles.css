@@ -641,7 +641,8 @@ body.reveal-ready .values-grid > *.reveal:nth-child(4){ transition-delay: .24s; 
   .realtor-grid{ grid-template-columns: 1fr 1fr; }
   .hero-truck{ display:none; }
 }
-@media (max-width: 720px){
+/* Collapse the nav into the menu button before it runs out of room */
+@media (max-width: 960px){
   nav.main-nav ul, .nav-cta .btn-outline, .nav-cta .btn-primary{ display:none; }
   .nav-toggle{ display:inline-flex; }
   nav.main-nav ul{
@@ -656,6 +657,8 @@ body.reveal-ready .values-grid > *.reveal:nth-child(4){ transition-delay: .24s; 
   nav.main-nav ul li.mobile-cta-item{ display:block; border-bottom:none; padding-top: 6px; }
   nav.main-nav ul li.mobile-cta-item + li.mobile-cta-item{ padding-top: 0; }
   nav.main-nav ul li.mobile-cta-item a.btn{ display:flex; padding: 14px 20px; border-bottom:none; }
+}
+@media (max-width: 720px){
   .card-grid, .steps, .testi-grid, .values-grid, .gallery-grid, .realtor-grid, .addon-list, .trust-grid{ grid-template-columns: 1fr; }
   .cta-banner{ flex-direction:column; align-items:flex-start; }
   .topbar .container{ justify-content:center; text-align:center; }
@@ -665,4 +668,17 @@ body.reveal-ready .values-grid > *.reveal:nth-child(4){ transition-delay: .24s; 
   .card-grid.two-up{ grid-template-columns: 1fr; }
   .mobile-sticky-cta{ display:flex; }
   body{ padding-bottom: 68px; }
+}
+
+/* Keep small phones from scrolling sideways */
+.footer-grid > *, .contact-grid > *{ min-width:0; }
+.footer-grid a{ overflow-wrap:anywhere; }
+@media (max-width: 400px){
+  .footer-grid{ grid-template-columns: 1fr; }
+}
+
+/* Two reviews fit side by side on wide screens: center them, no arrows needed */
+@media (min-width: 721px){
+  .testi-track{ justify-content:center; }
+  .testi-nav{ display:none; }
 }
