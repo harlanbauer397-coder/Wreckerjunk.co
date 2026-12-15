@@ -682,3 +682,11 @@ body.reveal-ready .values-grid > *.reveal:nth-child(4){ transition-delay: .24s; 
   .testi-track{ justify-content:center; }
   .testi-nav{ display:none; }
 }
+
+/* ===== Background texture (asphalt) ===== */
+:root{ --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .75 0 0 0 0 .87 0 0 0 0 .92 .5 0 0 0 -.19'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+body{ background-image: var(--texture); }
+.hero{ background-image: var(--texture), radial-gradient(circle at 18% 15%, var(--steel) 0%, var(--black) 58%); background-blend-mode: normal; }
+.page-hero{ background-image: var(--texture), radial-gradient(circle at 12% 10%, var(--steel) 0%, var(--charcoal-2) 62%); background-blend-mode: normal; }
+.trust-strip, .hero-cut{ background-image: var(--texture); }
+section[style*="--charcoal"], .site-footer{ background-image: var(--texture) !important; }
